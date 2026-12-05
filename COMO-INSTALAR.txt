@@ -1,0 +1,56 @@
+LIFE OS · versão instalável no iPhone
+======================================
+
+O que é: o mesmo app que está no Claude, em arquivos que você hospeda de graça
+e coloca na tela de início do iPhone. Abre em tela cheia, funciona sem internet
+e guarda os dados no próprio celular.
+
+Segurança: são só arquivos de página web (HTML, CSS, JavaScript em texto legível
+e imagens). Nada é instalado no sistema do iPhone: o app roda dentro do Safari,
+isolado do resto do aparelho, sem acesso a fotos, contatos ou outros apps.
+Para remover, basta apagar o ícone.
+
+PASSO A PASSO (dá para fazer só pelo iPhone, uns 10 minutos)
+-------------------------------------------------------------
+1. Descompacte
+   No app Arquivos, toque no LIFE-OS-instalavel.zip. Ele vira uma pasta com os
+   arquivos do app (index.html, app.js, app.css, sw.js, manifest.json e ícones).
+
+2. Crie uma conta grátis no GitHub
+   Acesse github.com no Safari e crie a conta (ou entre na sua).
+
+3. Crie o repositório
+   Toque em "+" > "New repository". Nome: lifeos. Marque "Public".
+   (O código fica público; os seus dados NÃO, eles ficam só no seu iPhone.)
+   Toque em "Create repository".
+
+4. Envie os arquivos
+   Na página do repositório, toque em "uploading an existing file"
+   (ou "Add file" > "Upload files"), selecione todos os arquivos da pasta
+   de uma vez (pode deixar este COMO-INSTALAR.txt de fora) e toque em
+   "Commit changes".
+
+5. Ative o site
+   Abra "Settings" > "Pages". Em "Build and deployment", em "Source", escolha
+   "Deploy from a branch". Em "Branch", escolha "main" e "/ (root)". Toque em "Save".
+   Espere 1 a 2 minutos. O endereço aparece no topo dessa página:
+   https://SEU-USUARIO.github.io/lifeos/
+
+6. Instale no iPhone
+   Abra esse endereço no Safari > toque em Compartilhar (quadrado com seta)
+   > "Adicionar à Tela de Início" > "Adicionar".
+   Depois, abra sempre pelo ícone LIFE OS.
+
+DICAS
+-----
+- Backup: os dados ficam só neste iPhone. Em Ajustes > Seus dados, use
+  "Exportar backup" de vez em quando e salve no iCloud Drive. O mesmo backup
+  pode ser importado na versão do Claude, e vice-versa.
+- Lembretes: em Ajustes > Alertas, toque em "Permitir notificações"
+  (iOS 16.4 ou mais novo, com o app aberto pelo ícone). Para avisos garantidos
+  mesmo com o app fechado, use Ajustes > Calendário do iPhone > "Gerar arquivo
+  do calendário" e toque em "Adicionar todos".
+- Assistente: nesta versão ele responde com os cálculos do próprio app, sem IA,
+  e nada sai do aparelho. A versão dentro do Claude usa a IA do Claude.
+- Atualizar: envie os arquivos novos para o mesmo repositório (substituindo os
+  antigos). O app mostra "Nova versão disponível" na próxima abertura.
